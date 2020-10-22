@@ -1,4 +1,4 @@
-In order to be able to access various service within a tenant on behalf of any user, existing in given tenant, it would be needed to setup Azure AD Application with delegated permissions to services, and grant admin consent to that. Here are steps how to do that:
+In order to access various services within a tenant on behalf of any user in the tenant, you'll need to set up an Azure AD Application with delegated permissions to the services, then grant admin consent to the services. Here are the steps for doing this:
 
 Setup single tenant application:
 
@@ -25,7 +25,7 @@ Setup single tenant application:
 ![[APP REGISTRATION STEP 5.2]](https://bctechsmstorage.blob.core.windows.net/bctech-images/006.png)
 ![[APP REGISTRATION STEP 5.3]](https://bctechsmstorage.blob.core.windows.net/bctech-images/007.png)
 
-6. Now it is needed to add delegated permissions for this application, so it can access all needed services, such as **Business Central**, **SharePoint**, **Power BI**, **Graph** or the like. Go to “API Permissions” -> “Add a permission”, and add needed permissions:
+6. Now, add delegated permissions for this application, so it can access all needed services, such as **Business Central**, **SharePoint**, **Power BI**, **Graph**, and so on. Go to "API Permissions" -> "Add a permission", and add the required permissions:
 
 ![[APP REGISTRATION STEP 6.1]](https://bctechsmstorage.blob.core.windows.net/bctech-images/009.png)
 ![[APP REGISTRATION STEP 6.2]](https://bctechsmstorage.blob.core.windows.net/bctech-images/010.png)
@@ -38,4 +38,4 @@ Setup single tenant application:
 ![[APP REGISTRATION STEP 7.1]](https://bctechsmstorage.blob.core.windows.net/bctech-images/014.png)
 ![[APP REGISTRATION STEP 7.2]](https://bctechsmstorage.blob.core.windows.net/bctech-images/015.png)
 
-Now, Application is fully setup: it has **Application ID URI**, **Secret**, and **Redirect URI**, and has delegated access to all needed services within given tenant, which means that it is now possible to acquire on-behalf tokens.
+Now, the application is fully setup. It has an **Application ID URI**, a **Secret**, and a **Redirect URI**, and has delegated access to all needed services within the given tenant. This means that it is now possible to acquire on-behalf tokens.
