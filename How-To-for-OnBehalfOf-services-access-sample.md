@@ -10,7 +10,7 @@ Setup single tenant application:
 
 ![[APP REGISTRATION STEP 2]](https://bctechsmstorage.blob.core.windows.net/bctech-images/002.png)
 
-3. Add **Redirect URI** to the application, go to “Authentication” -> “Platform Configurations” -> “Add a platform”, choose “Web” and specify “Redirect Uri”. Set the **Redirect Uri** value to `**https://businesscentral.dynamics.com/OAuthLanding.htm**`, so it will be possible to receive information from Azure AD to acquire tokens for the application:
+3. Add **Redirect URI** to the application, go to “Authentication” -> “Platform Configurations” -> “Add a platform”, choose “Web” and specify “Redirect Uri”. Set the **Redirect Uri** value to `https://businesscentral.dynamics.com/OAuthLanding.htm`, so it will be possible to receive information from Azure AD to acquire tokens for the application:
 
 ![[APP REGISTRATION STEP 3]](https://bctechsmstorage.blob.core.windows.net/bctech-images/016.png)
 
