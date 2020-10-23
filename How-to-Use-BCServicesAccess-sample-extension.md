@@ -3,7 +3,7 @@ This is how-to for [BCServicesAccess](https://github.com/microsoft/BCTech/tree/m
 Prerequisites:
 
 * Business Central 17.1 or later
-* Registered Application in your tenant in Azure AD, see [How-To](https://github.com/microsoft/BCTech/wiki/How-To-for-OnBehalfOf-services-access-sample) here.
+* Registered Application in your tenant in Azure AD, see [How-To](https://github.com/microsoft/BCTech/wiki/How-To-for-OnBehalfOf-services-access-sample) here. To complete the steps that follow, you'll need information about the registered application, which you can get from the Azure portal.
 
 1. Install "Sample Services Access" extension.
 2. Open page **50105**, “Sample Services Access”, click “Edit List” to switch to edit mode:
