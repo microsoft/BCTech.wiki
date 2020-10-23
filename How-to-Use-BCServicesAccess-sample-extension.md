@@ -1,3 +1,5 @@
+This is how-to for [BCServicesAccess](https://github.com/microsoft/BCTech/tree/master/samples/BCServicesAccess) sample usage.
+
 Prerequisites:
 
 * Business Central 17.1 or later
